@@ -1,6 +1,6 @@
-id=pixel7_32bit
-name=32BitPixel7 (ARM32 Runtime & Zygote)
+id=arm32_enabler
+name=32BitEnabler (ARM32 Runtime & Zygote)
 version=v2.0-isolated
 versionCode=200
 author=dllhost
-description=Isolated 32-bit ART runtime and zygote_secondary for Pixel 7 (panther) via mount namespace
+description=Isolated 32-bit ART runtime and zygote_secondary for Android 16 via mount namespace

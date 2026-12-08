@@ -1,5 +1,5 @@
 #!/system/bin/sh
-MODDIR="/data/adb/modules/pixel7_32bit"
+MODDIR="/data/adb/modules/arm32_enabler"
 BB="/data/adb/ksu/bin/busybox"
 LOG="/data/local/tmp/zygote32.log"
 

@@ -1,7 +1,7 @@
 #!/system/bin/sh
 set -e
 
-STAGE="/dev/pixel7_32bit_payload"
+STAGE="/dev/arm32_payload"
 BB="/data/adb/ksu/bin/busybox"
 PRIV="/dev/zygote32_ns"
 

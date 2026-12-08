@@ -1,7 +1,7 @@
 #!/system/bin/sh
 MODDIR=${0%/*}
 BB="/data/adb/ksu/bin/busybox"
-STAGE="/dev/pixel7_32bit_payload"
+STAGE="/dev/arm32_payload"
 
 resetprop -n ro.zygote zygote64_32
 resetprop -n ro.product.cpu.abilist arm64-v8a,armeabi-v7a,armeabi
