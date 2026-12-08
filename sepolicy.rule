@@ -1,0 +1,8 @@
+type_transition ksu zygote_exec:process zygote;
+allow ksu zygote_exec:file { execute read open getattr map };
+allow ksu zygote:process { transition dyntransition };
+allow zygote ksu:unix_stream_socket { read write getattr getopt setopt accept };
+allow zygote system_file:dir { search getattr read open };
+allow zygote system_file:file { read open getattr map execute };
+allow zygote device:dir { search getattr read open };
+allow zygote device:file { read open getattr map execute };

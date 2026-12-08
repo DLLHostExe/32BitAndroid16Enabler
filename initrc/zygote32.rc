@@ -1,0 +1,9 @@
+service zygote_secondary /data/adb/modules/pixel7_32bit/zygote32_wrapper.sh
+    class main
+    priority -20
+    user root
+    group root readproc reserved_disk
+    socket zygote_secondary stream 660 root system
+    socket usap_pool_secondary stream 660 root system
+    seclabel u:r:ksu:s0
+    task_profiles ProcessCapacityHigh MaxPerformance

@@ -1,0 +1,6 @@
+id=pixel7_32bit
+name=32BitPixel7 (ARM32 Runtime & Zygote)
+version=v2.0-isolated
+versionCode=200
+author=dllhost
+description=Isolated 32-bit ART runtime and zygote_secondary for Pixel 7 (panther) via mount namespace
