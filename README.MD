@@ -28,7 +28,7 @@ This module was **100% vibecoded** using **Gemini** and **DeepSeek** purely as a
 
 ## Disclaimer (AS-IS)
 * This module is provided **"AS-IS"** — in the exact state I built it and got it working on my own **Pixel 7 (Android 16 + KernelSU)**.
-* **No support, no updates, no device ports, and no guarantees.** Uploaded purely for fun for anyone who wants to mess around and experiment with it.
+* **No official support, device ports, or guarantees.** However, I will be adding my own tweaks and updates from time to time. Uploaded purely for fun for anyone who wants to mess around and experiment with it.
 * **I take zero responsibility** for bootloops, bricked devices, lost data, broken OTA updates, or any other issues. Flash only if you know what you are doing and how to disable modules.
 
 ---
@@ -63,5 +63,5 @@ Root-модуль для **KernelSU** (собрано и проверено на
 
 ## Отказ от ответственности (AS-IS)
 * Модуль выложен **«как есть» (AS-IS)** — ровно в том виде, в каком он был собран и заработал у меня на **Pixel 7 (Android 16 + KernelSU)**.
-* **Никакой поддержки, обновлений, фиксов под другие устройства и гарантий не будет.** Выложено просто по фану — кому интересно поковыряться и поразвлекаться.
+* **Официальной поддержки, портов под другие устройства и гарантий не будет.** Но я буду добавлять свои изменения и правки время от времени. Выложено просто по фану — кому интересно поковыряться и поразвлекаться.
 * **Автор не несёт никакой ответственности** за бутлупы, кирпичи, потерянные данные, сломанные обновления и любые другие последствия. Ставьте только если понимаете, что делаете, и знаете, как отключить модули.

@@ -1,19 +1,22 @@
 #!/system/bin/sh
 MODDIR="/data/adb/modules/arm32_enabler"
 BB="/data/adb/ksu/bin/busybox"
-LOG="/data/local/tmp/zygote32.log"
+FLAG="$MODDIR/.enable_logs"
+LOG="/data/local/tmp/arm32_enabler.log"
 
-echo "=== START $(date) ===" >> "$LOG"
-env | grep ANDROID_SOCKET >> "$LOG" || true
+log() {
+    [ -f "$FLAG" ] && echo "[wrapper $(date "+%H:%M:%S")] $*" >> "$LOG" || true
+}
 
+log "Starting zygote32_wrapper.sh"
 if [ ! -x "$BB" ]; then
-    echo "ERROR: busybox not found or not executable at $BB" >> "$LOG"
+    log "ERROR: busybox not executable at $BB"
     exit 1
 fi
 
 if [ ! -x "$MODDIR/zygote32_ns_init.sh" ]; then
-    echo "ERROR: zygote32_ns_init.sh missing or not executable" >> "$LOG"
+    log "ERROR: zygote32_ns_init.sh not executable"
     exit 1
 fi
 
-exec "$BB" unshare -m /system/bin/sh "$MODDIR/zygote32_ns_init.sh" >> "$LOG" 2>&1
+exec "$BB" unshare -m /system/bin/sh "$MODDIR/zygote32_ns_init.sh"
