@@ -6,3 +6,19 @@ allow zygote system_file:dir { search getattr read open };
 allow zygote system_file:file { read open getattr map execute };
 allow zygote device:dir { search getattr read open };
 allow zygote device:file { read open getattr map execute };
+
+# Fix legacy 32-bit native network interface enumeration (getifaddrs / SIOCGIFCONF) on Android 16
+allow untrusted_app untrusted_app netlink_route_socket { create bind getattr nlmsg_read write read setopt getopt };
+allow untrusted_app_25 untrusted_app_25 netlink_route_socket { create bind getattr nlmsg_read write read setopt getopt };
+allow untrusted_app_27 untrusted_app_27 netlink_route_socket { create bind getattr nlmsg_read write read setopt getopt };
+allow untrusted_app_29 untrusted_app_29 netlink_route_socket { create bind getattr nlmsg_read write read setopt getopt };
+
+allow untrusted_app untrusted_app udp_socket { ioctl };
+allow untrusted_app_25 untrusted_app_25 udp_socket { ioctl };
+allow untrusted_app_27 untrusted_app_27 udp_socket { ioctl };
+allow untrusted_app_29 untrusted_app_29 udp_socket { ioctl };
+
+allowxperm untrusted_app untrusted_app udp_socket ioctl { 0x8910-0x8927 };
+allowxperm untrusted_app_25 untrusted_app_25 udp_socket ioctl { 0x8910-0x8927 };
+allowxperm untrusted_app_27 untrusted_app_27 udp_socket ioctl { 0x8910-0x8927 };
+allowxperm untrusted_app_29 untrusted_app_29 udp_socket ioctl { 0x8910-0x8927 };
